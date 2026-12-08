@@ -21,6 +21,32 @@ GPU и дообучение модели не используются: на 18 
 
 Журнал проекта (что и когда делалось) — `../diary.md`.
 
+## Клонирование и запуск с нуля
+
+```bash
+git clone git@github.com:mrchekin/translearn_vestnik.git
+cd translearn_vestnik
+python3 -m pip install -r translearn/requirements.txt   # nltk, pymupdf
+
+cd translearn
+python3 src/brief.py out_md/статья.md -o out/brief.md   # работает сразу
+python3 src/lint.py перевод_en.md --ru out_md/статья.md
+```
+
+В репозитории есть всё, что нужно для брифа, карточек, TM, глоссария и линтера:
+Markdown корпуса (`work/rus_comp`, `work/eng_comp`), выровненные пары, глоссарий,
+статистика стиля и результаты по статьям.
+
+Чего нет и что восстанавливается:
+
+| нет | как восстановить |
+|---|---|
+| PDF-оригиналы (`work/rus`, `work/eng`) | положить PDF и выполнить `python3 ../pdf2md.py work/rus work/rus_comp` |
+| обрезки рисунков (`data/figures/`) | `python3 src/figures.py` (нужны PDF) |
+
+Путь к корпусу определяется сам: `work/` рядом с `translearn/`; переопределяется
+переменной `TL_CORPUS`.
+
 ## Быстрый старт
 
 ```bash

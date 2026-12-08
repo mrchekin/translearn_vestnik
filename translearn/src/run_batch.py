@@ -227,7 +227,8 @@ def main() -> int:
                      f"{r.get('figures', '—')} | {en} | `{r['folder']}` |")
     (out_root / "INDEX.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
-    print(f"\n{len(idx_rows)} articles in {time.time() - t0:.0f}s -> {out_root}")
+    print(f"\nprocessed {len(files)} articles in {time.time() - t0:.0f}s "
+          f"(index: {len(idx_rows)}) -> {out_root}")
     return 0
 
 

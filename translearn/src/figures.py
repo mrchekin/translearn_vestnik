@@ -381,6 +381,12 @@ def main() -> int:
     pdfs_ru = {p.name.split("_")[0]: p for p in (CORPUS / "rus").glob("*.pdf")}
     pdfs_en = {p.name.split("_")[0]: p for p in (CORPUS / "eng").glob("*.pdf")}
     pids = sorted(set(pdfs_ru) & set(pdfs_en))
+    if not pdfs_ru and not pdfs_en:
+        print(f"PDF не найдены в {CORPUS / 'rus'} и {CORPUS / 'eng'}: "
+              "существующие данные о рисунках сохранены.")
+        print("Чтобы извлечь рисунки, положите PDF в work/rus и work/eng "
+              "и повторите `python3 src/figures.py`.")
+        return 0
     if len(sys.argv) > 1:
         pids = [p for p in pids if p in sys.argv[1:]]
 

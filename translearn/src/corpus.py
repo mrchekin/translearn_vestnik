@@ -16,12 +16,18 @@ from pathlib import Path
 # Corpus location: the original PDFs and their markdown conversions live in
 # <workspace>/work (rus/, eng/, rus_comp/, eng_comp/).  The old checkout path
 # is kept as a fallback so earlier runs stay reproducible.
-CORPUS = Path(os.environ.get("TL_CORPUS", "/home/chekinmr/vestnik/work"))
+ROOT = Path(__file__).resolve().parent.parent      # translearn/
+_REPO = ROOT.parent                                 # корень проекта
+_LEGACY = Path("/home/chekinmr/vestnik/work")       # старое расположение
+
+# Корпус: переменная окружения > work/ рядом с translearn/ > старое место.
+# Так клон репозитория работает как рабочая папка без правок кода.
+CORPUS = (Path(os.environ["TL_CORPUS"]) if os.environ.get("TL_CORPUS")
+          else _REPO / "work")
 if not CORPUS.exists():
-    CORPUS = Path("/home/chekinmr/deepseek-harness/vestnik")
+    CORPUS = _LEGACY
 RU_DIR = CORPUS / "rus_comp"
 EN_DIR = CORPUS / "eng_comp"
-ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 DOCS = ROOT / "docs"
 OUT = ROOT / "out"
