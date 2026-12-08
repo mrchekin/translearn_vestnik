@@ -1,0 +1,469 @@
+{
+  "articles": 21,
+  "titles": {
+    "title_case": 21
+  },
+  "heading_shapes": {
+    "title_case": 70,
+    "all_caps": 186,
+    "sentence_case": 5
+  },
+  "abstract": {
+    "articles": 21,
+    "em_dash": 20,
+    "colon": 0,
+    "avg_sentences": 8.3,
+    "avg_words": 247.6
+  },
+  "keywords": {
+    "articles": 21,
+    "avg_items": 5.7,
+    "bold_colon": 21
+  },
+  "body_sentences": 3665,
+  "metrics": {
+    "counts": {
+      "abstract_sentences": 175,
+      "abstract_words": 5200,
+      "abstract_tense_past": 69,
+      "abstract_tense_present": 11,
+      "abstract_passive": 91,
+      "intro_sentences": 942,
+      "intro_words": 31572,
+      "intro_tense_mixed": 351,
+      "intro_tense_present": 119,
+      "intro_tense_past": 309,
+      "intro_passive": 413,
+      "methods_sentences": 605,
+      "methods_words": 15072,
+      "methods_tense_past": 353,
+      "methods_tense_mixed": 107,
+      "methods_tense_present": 47,
+      "methods_passive": 388,
+      "results_sentences": 916,
+      "results_words": 24549,
+      "results_tense_past": 375,
+      "results_tense_mixed": 196,
+      "results_tense_present": 94,
+      "results_passive": 267,
+      "discussion_sentences": 844,
+      "discussion_words": 24959,
+      "discussion_tense_past": 288,
+      "discussion_tense_mixed": 290,
+      "discussion_tense_present": 93,
+      "discussion_passive": 332,
+      "conclusion_sentences": 183,
+      "conclusion_words": 6045,
+      "conclusion_tense_past": 85,
+      "conclusion_tense_present": 15,
+      "conclusion_passive": 80,
+      "et_al_period": 586,
+      "et_al_no_period": 1,
+      "ie_period": 14,
+      "eg_period": 5,
+      "range_en_dash": 445,
+      "decimal_point": 1265,
+      "percent": 283,
+      "celsius": 23,
+      "plus_minus": 64,
+      "citation_parenthetical": 705,
+      "connector:in addition": 13,
+      "data_plural": 16,
+      "connector:according to": 112,
+      "unit_mg_slash_kg": 7,
+      "caption:Fig.": 79,
+      "caption:Table": 43,
+      "ref_n": 834,
+      "abstract_tense_mixed": 58,
+      "conclusion_tense_mixed": 64,
+      "citation_narrative": 18,
+      "caption:Figure": 6,
+      "ref_slavic_double_slash": 247,
+      "ref_pages": 322,
+      "ref_doi": 209,
+      "ref_vol": 20,
+      "p_value": 48,
+      "connector:as a result": 23,
+      "connector:thus": 4,
+      "unit_g_slash_kg": 13,
+      "unit_mg_kg": 14,
+      "connector:it should be noted": 10,
+      "connector:in contrast": 5,
+      "connector:therefore": 5,
+      "connector:in particular": 6,
+      "times_ten": 22,
+      "connector:in general": 1,
+      "connector:nevertheless": 1,
+      "data_singular": 2,
+      "connector:it was found": 4,
+      "decimal_comma": 71,
+      "connector:moreover": 1,
+      "connector:however": 4,
+      "connector:it was shown": 4,
+      "unit_g_kg": 6,
+      "connector:for example": 2
+    },
+    "examples": {
+      "range_en_dash": [
+        "Abstract —Biodegradation is one of the main factors limiting the efficiency and life time of gel-forming soil conditioners. The study quantifies this process using a laboratory analysis of biological oxygen demand (BOD) in innovative compos",
+        "Polymer-composite gel-forming materials for soil conditioning synthesized in the Russian Federation (RU patents nos. 2726561 and 2639789) under the Aquapastus trademark were studied (Smagin et al., 2019). They were composed of acrylic copol",
+        "In laboratory experiments, the innovative Russian soil modifiers were compared with the well-known international brand Aquasorb produced by SNF Group (SNF Water Science). This anionic polymeric superabsorbent in the form of cross-linked cop"
+      ],
+      "decimal_point": [
+        "Abstract —Biodegradation is one of the main factors limiting the efficiency and life time of gel-forming soil conditioners. The study quantifies this process using a laboratory analysis of biological oxygen demand (BOD) in innovative compos",
+        "Polymer-composite gel-forming materials for soil conditioning synthesized in the Russian Federation (RU patents nos. 2726561 and 2639789) under the Aquapastus trademark were studied (Smagin et al., 2019). They were composed of acrylic copol",
+        "In laboratory experiments, the innovative Russian soil modifiers were compared with the well-known international brand Aquasorb produced by SNF Group (SNF Water Science). This anionic polymeric superabsorbent in the form of cross-linked cop"
+      ],
+      "percent": [
+        "Abstract —Biodegradation is one of the main factors limiting the efficiency and life time of gel-forming soil conditioners. The study quantifies this process using a laboratory analysis of biological oxygen demand (BOD) in innovative compos",
+        "Polymer-composite gel-forming materials for soil conditioning synthesized in the Russian Federation (RU patents nos. 2726561 and 2639789) under the Aquapastus trademark were studied (Smagin et al., 2019). They were composed of acrylic copol",
+        "where ms , (kg) = ρ s × Vs is the standard weight of the material equivalent to the weight of atmospheric oxygen (oxidizer) in a closed BOD analyzer flask. For example, for a VELP RESPIROMETRIC Sensor System 6 for Soils liter incubator ( V "
+      ],
+      "celsius": [
+        "Abstract —Biodegradation is one of the main factors limiting the efficiency and life time of gel-forming soil conditioners. The study quantifies this process using a laboratory analysis of biological oxygen demand (BOD) in innovative compos",
+        "including pure distilled water and distilled water with a water extract from the compost consisting of rotting vegetables and fruits (potato, onion, apples, grape, oranges) with the soil humus. The gel structures were placed in 1-L incubati",
+        "As an example, a fragment of automatic monitoring of pressure dynamics P ( t ) in the process of oxygen absorption by Aquasorb hydrogel with the addition of a water extract from the compost, as well as the dynamic of content of absorbed oxy"
+      ],
+      "plus_minus": [
+        "Abstract —Biodegradation is one of the main factors limiting the efficiency and life time of gel-forming soil conditioners. The study quantifies this process using a laboratory analysis of biological oxygen demand (BOD) in innovative compos",
+        "about a high stability of acrylic polymer hydrogels (belonging to the class of “nonbiodegradable”) (Puoci et al., 2008; Patel et al., 2011; Campos et al., 2015; Behera, Mahanwar, 2020; Ostrand et al., 2020; Smagin et al., 2022; Adjuik, et a",
+        "The addition of a water extract from the compost to the swelling solution sharply (by 8–15 times) enhanced the biodegradation of the studied polymeric materials. For the most stable hydrogel A22, the halflife decreased by 15 times to 0.17 ±"
+      ],
+      "citation_parenthetical": [
+        "(Certini, Scalenghe, 2006; Patel et al., 2011; Rosenkranz, Chamy, 2013; Smagin et al., 2018)",
+        "(Dale, 1978; Rosenkranz, Chamy, 2013; Smagin et al., 2018)",
+        "(Linden et al., 2008; Rosenkranz, Chamy, 2013)"
+      ],
+      "connector:in addition": [
+        "Polymer-composite gel-forming materials for soil conditioning synthesized in the Russian Federation (RU patents nos. 2726561 and 2639789) under the Aquapastus trademark were studied (Smagin et al., 2019). They were composed of acrylic copol",
+        "A special place is occupied by data centers of research institutes and educational institutions, such as the “Soil-Geographical Database of Russia Information System” Center for Collective Use of Educational and Scientific Equipment at Mosc",
+        "The technological method proposed in (Smagin, 2012; Smagin et al., 2018) for removing organic soil modifiers from the surface to the calculated depth guarantees an increase in their resistance to biodegradation and a corresponding prolongat"
+      ],
+      "data_plural": [
+        "A preliminary adaptation of the method of BOD analysis on the basis of the VELP RESPIROMETRIC Sensor System 6 for Soils demonstrated that, to obtain representative BOD curves in the case of composite gel-forming soil conditioners, a long in",
+        "According to this formula and the data of (Lentz et al., 2008), the half-life of PAA exceeds 6.5 years. Closely estimations of half-lives of 5–7 years for superabsorbent gel-forming polymers are given in (Ostrand et al., 2020). These data a",
+        "It is usually used for the creation of fertile layers of urban constructozems. The samples were air-dried at a laboratory, and detritus was then crushed and mixed by an electromixer to a homogeneous mass. All samples were sieved through a 2"
+      ],
+      "connector:according to": [
+        "BOD analysis uses incubation of organic matter in closed vessels with an automatic control of oxygen consumption dynamics. Regardless of the oxygen consumption rate, the maximum BOD value Um , g/m3 = mg/L, in a hermetically sealed incubator",
+        "At the same time, the specific BOD index U m estimated relative to volume of the studied sample V s, g/m3 , can obviously vary greatly depending on the amount of substance used in the analysis (volume or weight) according to formula (2) for",
+        "where ms , (kg) = ρ s × Vs is the standard weight of the material equivalent to the weight of atmospheric oxygen (oxidizer) in a closed BOD analyzer flask. For example, for a VELP RESPIROMETRIC Sensor System 6 for Soils liter incubator ( V "
+      ],
+      "unit_mg_slash_kg": [
+        "According to this formula and the data of (Lentz et al., 2008), the half-life of PAA exceeds 6.5 years. Closely estimations of half-lives of 5–7 years for superabsorbent gel-forming polymers are given in (Ostrand et al., 2020). These data a",
+        "earthworms (Schlich et al., 2013). In the soil, the efficient silver concentration, which inhibits plant growth, ranges from 50–1000 mg/kg of the solid phase or from 250 to 5000 ppm of the liquid phase at 20% water content in the soil (Lang",
+        "Abstract —The purpose of this research was to study the interannual and seasonal dynamics of mobile potassium compounds in orchard soil and assess the potassium status of apple trees influenced by foliar and ground fertilization with potass"
+      ],
+      "caption:Fig.": [
+        "Fig. 1. External view and main functional parts of the VELP RESPIROMETRIC Sensor System 6 for Soils automatic system applied to analysis of BOD in gels.",
+        "Fig. 2. Experimental trend P ( t ) and its transformation into oxygen-consumption curve C ( t ) according to formula (11).",
+        "Fig. 3. BOD respirometric curves for different types of hydrogels and conditions of their incubation. For the name of the gels, see Materials and Methods; Ag 10, 100 ppm, doses of biocides."
+      ],
+      "caption:Table": [
+        "Table 1. Approximation parameters and their statistics for BOD models (11) and (12)",
+        "Table 1. Particle-size composition and some properties of sandy soddy–podzolic soils of pine ecosystems of the Moscow River valley",
+        "Table 2. Approximation parameters of BHCs by the van Genuchten function"
+      ],
+      "citation_narrative": [
+        "Lands (2018)",
+        "Rostov (2010)",
+        "Belgorod (2012)"
+      ],
+      "caption:Figure": [
+        "Figure 3 presents a simplified structure of a distributed IS, which shows the information flows of client requests for retrieving primary information stored in several soil data centers, generating a data block for processing using a standa",
+        "Figure 8 presents a comparative assessment of soil respiration (CO2 emission) in soddy–podzolic sandy soil and in stratified soil structures based on detritus for growing tree crops. The parameter strongly varied with time, and the differen",
+        "Figure 2 shows experimental IS of the studied soil samples and their approximation by fundamental models of disjoining pressure (5) and BET (1) in the linearized form (the inset). The results of their transformation into thermodynamic water"
+      ],
+      "ref_slavic_double_slash": [
+        "- Golozubov, O.M., Rozhkov, V.A., Alyabina, I.O., et al., Technologies and standards in the information systems of the soil-geographic database of Russia, Eurasian Soil Sci., 2015, vol. 48, no. 1, pp. 1–10. https://doi.org/10.1134/S10642293",
+        "- https://doi.org/10.25680/7920.2018.82.47.001 https://esdac.jrc.ec.europa.eu/resource-type/european-soil-database-soil-properties. https://iiasa.ac.at/web/home/research/researchPrograms/water/HWSD.html.36",
+        "- https://sis.agr.gc.ca/cansis/"
+      ],
+      "ref_pages": [
+        "- Golozubov, O.M., Rozhkov, V.A., Alyabina, I.O., et al., Technologies and standards in the information systems of the soil-geographic database of Russia, Eurasian Soil Sci., 2015, vol. 48, no. 1, pp. 1–10. https://doi.org/10.1134/S10642293",
+        "- Rozhkov, V.A., The development of soil informatics, Eurasian Soil Sci., 2002, vol. 35, no. 7, pp. 761–770.",
+        "- Brianskaia, I.P., Vasenev, V.I., Brykova, R.A., et al., Analysis of volume and properties of imported soils for prediction of carbon stocks in soil constructions in the Moscow metropolis, Eurasian Soil Sci., 2020, vol. 53, no. 12, p. 1809"
+      ],
+      "ref_doi": [
+        "- Golozubov, O.M., Rozhkov, V.A., Alyabina, I.O., et al., Technologies and standards in the information systems of the soil-geographic database of Russia, Eurasian Soil Sci., 2015, vol. 48, no. 1, pp. 1–10. https://doi.org/10.1134/S10642293",
+        "- https://doi.org/10.25680/7920.2018.82.47.001 https://esdac.jrc.ec.europa.eu/resource-type/european-soil-database-soil-properties. https://iiasa.ac.at/web/home/research/researchPrograms/water/HWSD.html.36",
+        "- Stolbovoi, V.S., State register of Russian agriculture soils, in Pochvy–strategicheskii resurs Rossii: tezisy dokladov VIII s”ezda Obshchestva pochvovedov im. V.V. Dokuchaeva i Shkoly molodykh uchenykh po morfologii i klassifikatsii pochv"
+      ],
+      "ref_vol": [
+        "- Hoffmann, C., Golozubov, O., Alyabina, I., et al., Chapter I/12: standards for the collection, management and provision of soil research data: two national case studies, in Novel Methods and Results of Landscape Research in Europe, Centra",
+        "Vol. 78 No. 4 2023",
+        "Vol. 78 No. 4 2023"
+      ],
+      "p_value": [
+        "In the large pressure range from 0 to 10000 cm of water column, which is technologically important from the point of view of mass transfer and root water consumption, BHC curves are well described by the standard van Genuchten function with",
+        "series, respectively. The increase in water consumption relative to the control was 63% for the one-layer structure and 134% for the two-layer structure. These data corresponded to the increase in phytoproductivity and were within the limit",
+        "Basal respiration, substrate induced respiration (SIR), and microbial biomass carbon (Cmic) were studied for soils of different natural zones. In oligotrophic bog soils of the taiga zone, BR statistically significantly negatively correlated"
+      ],
+      "connector:as a result": [
+        "The detritus accumulation optimizes the initially low water-retention capacity of sandy soil proportionally to the thickness of the litter layer (Figs. 3a, 3b, middle and lower parts). As a result of high water",
+        "Studies have shown that oil pollution causes a significant increase in soil organic carbon. In oil-contaminated soils, the composition of soluble fractions of organic matter changes: the content of humic-acid fractions, presumably associate",
+        "To solve the above problems, the staff of the faculty participated in the development of a number of issues related to the impact of the oil industry on soil and vegetation cover, taking into account the natural and climatic characteristics"
+      ],
+      "connector:thus": [
+        "thetic products is created per every 100 mm of precipitation or 1000 t ha–1 of water in areas with less than 600 mm of precipitation. According to the data of forestry zoning (Molchanov, 1960), the area of the most tolerant to the soil wate",
+        "Phenolic compounds are important plant metabolites involved in the key biochemical processes, including respiration, photosynthesis, glycolysis, and oxidative phosphorylation. They fulfill structural and protective functions of promoting ce",
+        "SEM vs. 1 μm per pixel for CT), as well as by differences in the field of view (30 × 50 μm for FIB-SEM vs. 1300 × 1300 μm for CT). Consequently, FIB-SEM provides access to the pore size range that lies beyond the resolution limit of X-ray c"
+      ],
+      "unit_g_slash_kg": [
+        "An important indicator for determination of the PROCS standards is the total projective cover of vegetation (TPC). Work (Solov’eva and Trofimov, 2008) revealed relationships between the TPC and oil content for the main types of soils in the",
+        "ment with wheat plants (Trofimov et al., 2008) showed that the oil content in the soil up to a level of 3 g/kg does not have a negative effect on the growth of wheat. Apparently, the composition of oil has a significant impact on the resist",
+        "The response of higher plants to oil pollution of soils in the aspect of environmental regulation is discussed in detail in the work of Kovaleva et al. (2022). In an experiment on vegetation, the effects of different doses of oil on the bio"
+      ],
+      "unit_mg_kg": [
+        "The following gradation of levels of potassium available to plants in soils of fruit plantations was proposed for loamy noncarbonate soils of the Russian Plain: low potassium level (less than 100 mg kg–1 ), medium potassium level (100–200 m",
+        "sium in unfertilized soil under the orchard during the growing season in 2016–2020 was 75.68 ± 3.52 mg kg–1 in the 0- to 20-cm soil layer, 58.00 ± 6.89 mg kg–1 in the 20- to 40-cm layer, and 56.12 ± 6.47 mg kg–1 in the 40–60 cm layer. Despi",
+        "root system of an apple tree on 54–118 rootstock quite completely covers the 0- to 60-cm soil layer, the motion of potassium within these limits will not impair the nutrition of the trees. However, with further increase in the reserves of t"
+      ],
+      "connector:it should be noted": [
+        "The results of studying the interannual dynamics of mobile potassium in the Haplic Luvisol of apple orchard (Table 3) differ from the data obtained on chernozems. The level of mobile potassium in the unfertilized soil remained stable during",
+        "Nevertheless, additional soil and foliar nutrition with potassium influenced the potassium content in the leaves; the effect of soil fertilizers was observed annually, while foliar fertilization was active in years with a high yield or when",
+        "It should be noted that problems associated with the use of the background value indicator are largely related to the existing conceptual and terminological apparatus. In particular, in GOST (State Standard) 27593-1988, the background conte"
+      ],
+      "connector:in contrast": [
+        "We believe that this approach to rationing is unacceptable for soils. Unlike an air or water environment, soil is a source of elements and compounds that are necessary for plant and animal organisms, as well as a means of producing agricult",
+        "Nikodim Antonovich Kachinsky (1894–1976), a graduate of the Petrovskaya (Timiryazev) Academy and a student of Prof. S.A. Zakharov, who had distinguished himself in the field of soil physics, was invited to Moscow State University. In the 19",
+        "the solid phase used in the calculations for the sample under study. Below, as an example, we present the results of our research on agroturf soil using three different soil methods (Tver oblast, site of the All-Russian Research Institute o"
+      ],
+      "connector:therefore": [
+        "Abstract —The adsorption properties of dispersed systems are determined by their surface energy, therefore the parameters of hygroscopy (adsorbed water content) and dispersity (specific surface area of the solid phase) of soils and sediment",
+        "Intensity indices can be used to map zones of vegetative stress that may be caused by high salinity (Sarkar et al., 2023). The brightness index can also be used to map regions where vegetation is under stress. The index proposed by the auth",
+        "and rubidium are mostly accumulated in agronomically valuable aggregates 5–2 mm in diameter. The minimum of accumulation was fixed in the biggest aggregates larger than 5 mm. According to our assumptions, the main reason for such accumulati"
+      ],
+      "connector:in particular": [
+        "(nitrogen, carbon dioxide, alkanes, organic dyes, etc.) and polar (water) molecules with an effective area from 0.125 nm2 (water) to 0.643 nm2 (n-octane), but the calculation principle based on the BET theory (model) with the estimate of th",
+        "Nikodim Antonovich Kachinsky (1894–1976), a graduate of the Petrovskaya (Timiryazev) Academy and a student of Prof. S.A. Zakharov, who had distinguished himself in the field of soil physics, was invited to Moscow State University. In the 19",
+        "specificity of the analyzed soils, in particular their dispersity and the surface interphase interactions. Standard potential Ψ0 varied from 670 to 820 kJ kg–1 without any relationship with the granulometric composition, as it is assumed by"
+      ],
+      "times_ten": [
+        "where NA = 6.02 × 1023 mol–1 is the Avogadro constant; M = 0.018 kg mol–1 is the molar water mass; and s 0, m2 , is the effective area of water molecule. The following equation is used to determine it (Gregg and Sing, 1982):",
+        "where r 0 = 1.38 × 10–10 m is the crystal-chemical radius of the water molecule.",
+        "≥}≥, J/kg1 000 000y = 870036e 30.116 xR 2 = 0.9935100 000y = 639119e 30.332 x10 000 R 2 = 0.99291y = 914317e 31.55 x y = 819258e 30.5959 xy = 767147e 37.231 x R 2 = 0.9902 R 2 = 0.9972 21000 R 2 = 0.998131000 2 4 6 8 10 12 14 16W , %"
+      ],
+      "connector:in general": [
+        "Nikodim Antonovich Kachinsky (1894–1976), a graduate of the Petrovskaya (Timiryazev) Academy and a student of Prof. S.A. Zakharov, who had distinguished himself in the field of soil physics, was invited to Moscow State University. In the 19"
+      ],
+      "connector:nevertheless": [
+        "The specified methods for determining the granulometric composition of clayey cohesive soils, dispersed soils and fine soil do not provide unambiguously equal data on granulometric composition, even with the same soil preparation, which is "
+      ],
+      "data_singular": [
+        "Approximation of the WRC experimental data was performed with the Sigma Plot-11 Regression Wizard nonlinear regression algorithms. The software automatically determined the initial nonlinear regression parameters and gave the range of their",
+        "A neuron is the basic element of a neural network that takes input data and performs mathematical operations on it, namely, first, the input data is multiplied by its weights; then, they are added together and a threshold value is added to "
+      ],
+      "connector:it was found": [
+        "These graphic results are proven by the more objective statistical analysis of the adequacy of the approximation results to the approximation of the experimental WRC data set by the comparable models (Table 2). The coefficients of determina",
+        "In (Ma et al., 2023), the soil salinity change in the Verigan Kuqa River Oasis (western China) from 1996 to 2021 was investigated using three ensemble learning models (RF, XGBoost, and LightGBM) and the Google Earth Engine cloud platform, f",
+        "We shouldn’t forget that the part of heavy metals enters the fields with mineral and organic fertilizers, which are essential for the modern agriculture. Many types of fertilizers, in particular phosphorous, contain heavy metal impurities ("
+      ],
+      "decimal_comma": [
+        "Abstract —A laboratory experiment has been carried out to investigate the sorption behavior of 2,4-D onto two types of bentonite material: Na–Ca bentonite and organically modified bentonite (HDTMA-Br) using hexadecyltrimethylammonium bromid",
+        "ADSORPTION OF 2,4-DICHLOROPHENOXYACETIC ACID",
+        "Anionic herbicides include 2,4-dichlorophenoxyacetic acid (hereinafter, 2,4-D), an organochlorine compound from the group of synthetic auxins. This is currently one of the most widely used herbicides against dicotyledonous weeds in the worl"
+      ],
+      "connector:moreover": [
+        "The soils we studied turned out to be quite fertile. The organic carbon content in air-dry aggregates is higher in these samples than the average numbers for sod-podzolic soil (it fluctuates between 3.5 to 6.7%, moreover with the decrease g"
+      ],
+      "connector:however": [
+        "The distribution of zirconium, niobium, titanium, chromium, aluminum, depended only on location relative to slope (proved using Factorial ANOVA for Zr, Nb, Ti, Cr, and using nonlinear Kruskal–Wallis ANOVA by Ranks for aluminum). Here we als",
+        "The examination of correlation is very important for identification of heavy metal the source of heavy metal inputs into the soil. The high correlations may indicate a single source of input of the correlated elements into the soil. The res",
+        "ally less rich in these elements. However rather high fluctuation of concentrations for the niobium and zirconium, as well as chromium, is more peculiar not to the uniform influence of the parent rock, but to the influence of external facto"
+      ],
+      "connector:it was shown": [
+        "Abstract —The patterns of transformation of n- alkanes as biomarkers were studied to assess dynamic of transformation of petroleum products (PPs) in oil-contaminated soils of the chestnut series (Stavropol krai). The study revealed patterns",
+        "while its humus content was higher with the recorded lower decrease of a proportion of carbon atoms of the n- alkanes ∑С15С17С19, compared to L-CH soil. Against a background of intensification of microbiological activity, there was an incre",
+        "The study looked into the peculiarities of transformation of n- alkanes as biomarkers, providing insight into PP transformation in oil-contaminated soils of the Chestnut series of Stavropol krai. The hydrocarbon state of soils of land plots"
+      ],
+      "unit_g_kg": [
+        "The investigation focused on chestnut soils samples from the Neftekumskii district of Stavropol krai; specifically, meadow-chestnut weakly-salinized (Gleyic Kastanozems Chromic) (hereinafter, M-CH) and light-chestnut soils (Haplic Kastanoze",
+        "Assessment of PP transformation in soils of the model experiment over time. The content of n -alkanes isolated from freshly contaminated soil samples with oil (dose of 100 g kg–1 ) amounted to approximately 18 and 21% of the total PP conten",
+        "The distribution of n- alkanes slightly differs in soil contaminated with oil (dose 100 g kg–1 ) over 4 months (Figs. 6a, 6b). Although the majority of normal alkanes encompassed a homologous series in the range"
+      ],
+      "connector:for example": [
+        "et al., 2014) and SoilGRIDs (Hengl, 2014; Hengl et al., 2014). However, there are also models created, using traditional software products, for example SOLIM (Zhu et al., 1997) and ImSoil (Zhogolev and Savin, 2025).",
+        "One of the purposes of using imitation modelling is to assess the state of agricultural vegetation in interpretable terms, for example through structural and functional parameters: Leaf Area Index, expected yield, and photosynthesis and tra"
+      ]
+    }
+  },
+  "heading_map": {
+    "conflict": [
+      [
+        [
+          "КОНФЛИКТ ИНТЕРЕСОВ",
+          "CONFLICT OF INTEREST"
+        ],
+        20
+      ],
+      [
+        [
+          "КонФЛиКТ инТереСоВ",
+          "CONFLICT OF INTEREST"
+        ],
+        1
+      ]
+    ],
+    "discussion": [
+      [
+        [
+          "Обсуждение",
+          "DISCUSSION"
+        ],
+        16
+      ]
+    ],
+    "methods": [
+      [
+        [
+          "Материалы и методы",
+          "MATERIALS AND METHODS"
+        ],
+        13
+      ],
+      [
+        [
+          "Объекты и методы исследования",
+          "MATERIALS AND METHODS"
+        ],
+        1
+      ],
+      [
+        [
+          "Объекты и методы",
+          "MATERIALS AND METHODS"
+        ],
+        1
+      ]
+    ],
+    "intro": [
+      [
+        [
+          "Введение",
+          "INTRODUCTION"
+        ],
+        21
+      ]
+    ],
+    "references": [
+      [
+        [
+          "СПИСОК ЛИТЕРАТУРЫ",
+          "REFERENCES"
+        ],
+        19
+      ],
+      [
+        [
+          "CПИСОК ЛИТЕРАТУРЫ",
+          "REFERENCES"
+        ],
+        1
+      ],
+      [
+        [
+          "СПиСоК ЛиТераТУрЫ",
+          "REFERENCES"
+        ],
+        1
+      ]
+    ],
+    "conclusion": [
+      [
+        [
+          "Заключение",
+          "CONCLUSIONS"
+        ],
+        20
+      ],
+      [
+        [
+          "Выводы",
+          "CONCLUSIONS"
+        ],
+        1
+      ]
+    ],
+    "front": [
+      [
+        [
+          "КИНЕТИЧЕСКАЯ ОЦЕНКА БИОДЕГРАДАБЕЛЬНОСТИ ГЕЛЬ-ФОРМИРУЮЩИХ ПОЧВЕННЫХ КОНДИЦИОНЕРОВ НА БАЗЕ БПК-АНАЛИЗА",
+          "Kinetic Estimation of the Biodegradability of Gel-Forming Soil Conditioners on the Basis of BOD Analysis"
+        ],
+        1
+      ],
+      [
+        [
+          "ОПЫТ СОЗДАНИЯ ИНФОРМАЦИОННОЙ СИСТЕМЫ В ЦЕЛЯХ РАЦИОНАЛЬНОГО ИСПОЛЬЗОВАНИЯ ПОЧВЕННЫХ РЕСУРСОВ",
+          "Experience in Creating an Information System for Rational Use of Soil Resources"
+        ],
+        1
+      ],
+      [
+        [
+          "ИМИТАЦИОННОЕ МОДЕЛИРОВАНИЕ И ПРАКТИЧЕСКОЕ ИСПОЛЬЗОВАНИЕ ГИДРОЛОГИЧЕСКОЙ ФУНКЦИИ ДЕТРИТА В ТЕХНОЛОГИЯХ ПОЧВЕННОГО КОНСТРУИРОВАНИЯ",
+          "Simulation Modeling and Practical Use of the Hydrological Function of Detritus in Soil-Engineering Technologies"
+        ],
+        1
+      ]
+    ],
+    "results": [
+      [
+        [
+          "Результаты",
+          "RESULTS"
+        ],
+        16
+      ]
+    ],
+    "funding": [
+      [
+        [
+          "Информация о финансировании работы",
+          "FUNDING"
+        ],
+        20
+      ]
+    ],
+    "ethics": [
+      [
+        [
+          "СОБЛЮДЕНИЕ ЭТИЧЕСКИХ СТАНДАРТОВ",
+          "ETHICS APPROVAL AND CONSENT TO PARTICIPATE"
+        ],
+        12
+      ],
+      [
+        [
+          "СоБЛЮдение ЭТиЧеСКиХ СТандарТоВ",
+          "ETHICS APPROVAL AND CONSENT TO PARTICIPATE"
+        ],
+        1
+      ],
+      [
+        [
+          "СОБЛЮДЕНИЕ ЭТИЧЕСКИХ СТАНДАРТОВ.",
+          "ETHICS APPROVAL AND CONSENT TO PARTICIPATE"
+        ],
+        1
+      ]
+    ],
+    "acknowledgements": [
+      [
+        [
+          "Благодарность",
+          "ACKNOWLEDGMENTS"
+        ],
+        2
+      ],
+      [
+        [
+          "БЛАГОДАРНОСТИ",
+          "ACKNOWLEDGMENTS"
+        ],
+        1
+      ]
+    ]
+  }
+}

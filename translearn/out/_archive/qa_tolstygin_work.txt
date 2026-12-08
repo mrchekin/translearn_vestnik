@@ -1,0 +1,62 @@
+QA report: /home/chekinmr/vestnik/work/tolstygin2025_en
+  errors=6  warnings=12  info=1
+
+## ERROR (6)
+  - [heading_case] L27: Заголовок «Introduction» принят в написании INTRODUCTION.
+      fix: INTRODUCTION
+      … Introduction
+  - [heading_case] L50: Заголовок «Materials and Methods» принят в написании MATERIALS AND METHODS.
+      fix: MATERIALS AND METHODS
+      … Materials and Methods
+  - [heading_case] L106: Заголовок «Results» принят в написании RESULTS.
+      fix: RESULTS
+      … Results
+  - [heading_case] L140: Заголовок «Discussion» принят в написании DISCUSSION.
+      fix: DISCUSSION
+      … Discussion
+  - [term_missing] Термин «свойств почв» не найден в переводе (в корпусе: «soil properties»).
+      fix: soil properties
+  - [term_missing] Термин «гранулометрического состава» не найден в переводе (в корпусе: «granulometric composition»).
+      fix: granulometric composition
+
+## WARNING (12)
+  - [title_case] L1: Заголовок статьи — Title Case, не ЗАГЛАВНЫМИ.
+      fix: Focused Ion Beam Scanning Electron Microscopy In Soil Science: New Approaches To The Analysis Of Soil Structure
+      … FOCUSED ION BEAM SCANNING ELECTRON MICROSCOPY IN SOIL SCIENCE: NEW APPROACHES TO THE ANALYSIS OF SOI
+  - [heading_case] L21: Основной раздел должен быть ЗАГЛАВНЫМИ: «Editorial queries».
+      fix: EDITORIAL QUERIES
+      … Editorial queries
+  - [heading_case] L41: Основной раздел должен быть ЗАГЛАВНЫМИ: «Editorial queries».
+      fix: EDITORIAL QUERIES
+      … Editorial queries
+  - [heading_case] L97: Основной раздел должен быть ЗАГЛАВНЫМИ: «Editorial queries».
+      fix: EDITORIAL QUERIES
+      … Editorial queries
+  - [heading_case] L130: Основной раздел должен быть ЗАГЛАВНЫМИ: «Editorial queries».
+      fix: EDITORIAL QUERIES
+      … Editorial queries
+  - [heading_case] L156: Основной раздел должен быть ЗАГЛАВНЫМИ: «Editorial queries».
+      fix: EDITORIAL QUERIES
+      … Editorial queries
+  - [heading_case] L164: Основной раздел должен быть ЗАГЛАВНЫМИ: «Conclusion».
+      fix: CONCLUSION
+      … Conclusion
+  - [heading_case] L174: Основной раздел должен быть ЗАГЛАВНЫМИ: «Editorial queries».
+      fix: EDITORIAL QUERIES
+      … Editorial queries
+  - [heading_case] L181: Основной раздел должен быть ЗАГЛАВНЫМИ: «Funding information».
+      fix: FUNDING INFORMATION
+      … Funding information
+  - [heading_case] L193: Основной раздел должен быть ЗАГЛАВНЫМИ: «Editorial queries».
+      fix: EDITORIAL QUERIES
+      … Editorial queries
+  - [keywords] Ключевые слова: формат **Keywords:** …
+  - [in_the_work] L54: Калька «в работе»: используйте in this study.
+      fix: in this study
+      … in the work
+
+## INFO (1)
+  - [sentence_length] Предложений длиннее 70 слов: 1 (p90 корпуса — 51).
+      … The roundness of pores was calculated by formula (1): where C is the roundness of the pore, S is the
+
+style score: 3/100

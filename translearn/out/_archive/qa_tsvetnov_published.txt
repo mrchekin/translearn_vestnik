@@ -1,0 +1,22 @@
+QA report: /home/chekinmr/deepseek-harness/vestnik/eng_comp/S0147687425700322_Цветнов_3_2025.md
+  errors=0  warnings=1  info=6
+
+## WARNING (1)
+  - [ref_double_slash] В списке литературы 11 записей с разделителем «//» (русская традиция; в английском тексте не нужен).
+      fix: Journal Name, 2020, Vol. 1, pp. 1–10.
+
+## INFO (6)
+  - [sentence_length] Предложений длиннее 70 слов: 6 (p90 корпуса — 51).
+      … It is shown that, in the long term after the fallout, the distribution of<sup>137</sup> Cs across a 
+  - [space_before_punct] L13: Пробел перед знаком препинания (артефакт конвертации или калька).
+      … > ,
+  - [space_before_punct] L82: Пробел перед знаком препинания (артефакт конвертации или калька).
+      … ) .
+  - [space_before_punct] L167: Пробел перед знаком препинания (артефакт конвертации или калька).
+      … > .
+  - [space_before_punct] L169: Пробел перед знаком препинания (артефакт конвертации или калька).
+      … ) .
+  - [space_before_punct] L171: Пробел перед знаком препинания (артефакт конвертации или калька).
+      … _ ,
+
+style score: 94/100

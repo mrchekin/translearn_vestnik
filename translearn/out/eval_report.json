@@ -1,0 +1,240 @@
+{
+  "folds": [
+    {
+      "pid": "S0147687423030122",
+      "sentences": 280,
+      "glossary_entries": 3293,
+      "vocab": 585,
+      "term_coverage": 0.564,
+      "glossary_accuracy": 0.646,
+      "glossary_hits": 1900,
+      "tm_term_hit": 0.424,
+      "tm_term_n": 33
+    },
+    {
+      "pid": "S0147687423040063",
+      "sentences": 207,
+      "glossary_entries": 3396,
+      "vocab": 505,
+      "term_coverage": 0.521,
+      "glossary_accuracy": 0.655,
+      "glossary_hits": 1567,
+      "tm_term_hit": 0.242,
+      "tm_term_n": 33
+    },
+    {
+      "pid": "S0147687423040075",
+      "sentences": 194,
+      "glossary_entries": 3340,
+      "vocab": 576,
+      "term_coverage": 0.564,
+      "glossary_accuracy": 0.667,
+      "glossary_hits": 1713,
+      "tm_term_hit": 0.125,
+      "tm_term_n": 32
+    },
+    {
+      "pid": "S0147687423040099",
+      "sentences": 151,
+      "glossary_entries": 3380,
+      "vocab": 455,
+      "term_coverage": 0.644,
+      "glossary_accuracy": 0.776,
+      "glossary_hits": 1399,
+      "tm_term_hit": 0.288,
+      "tm_term_n": 52
+    },
+    {
+      "pid": "S0147687424010058",
+      "sentences": 209,
+      "glossary_entries": 3338,
+      "vocab": 423,
+      "term_coverage": 0.539,
+      "glossary_accuracy": 0.736,
+      "glossary_hits": 1496,
+      "tm_term_hit": 0.059,
+      "tm_term_n": 17
+    },
+    {
+      "pid": "S0147687424700054-Дабахов 2",
+      "sentences": 193,
+      "glossary_entries": 3280,
+      "vocab": 436,
+      "term_coverage": 0.61,
+      "glossary_accuracy": 0.74,
+      "glossary_hits": 1759,
+      "tm_term_hit": 0.158,
+      "tm_term_n": 19
+    },
+    {
+      "pid": "S014768742470011X",
+      "sentences": 174,
+      "glossary_entries": 3324,
+      "vocab": 388,
+      "term_coverage": 0.649,
+      "glossary_accuracy": 0.768,
+      "glossary_hits": 1935,
+      "tm_term_hit": 0.175,
+      "tm_term_n": 40
+    },
+    {
+      "pid": "S0147687424700364",
+      "sentences": 124,
+      "glossary_entries": 3407,
+      "vocab": 287,
+      "term_coverage": 0.659,
+      "glossary_accuracy": 0.705,
+      "glossary_hits": 1154,
+      "tm_term_hit": 0.233,
+      "tm_term_n": 43
+    },
+    {
+      "pid": "S0147687424700388",
+      "sentences": 201,
+      "glossary_entries": 3328,
+      "vocab": 491,
+      "term_coverage": 0.627,
+      "glossary_accuracy": 0.674,
+      "glossary_hits": 2273,
+      "tm_term_hit": 0.25,
+      "tm_term_n": 68
+    },
+    {
+      "pid": "S0147687424700509",
+      "sentences": 206,
+      "glossary_entries": 3359,
+      "vocab": 374,
+      "term_coverage": 0.575,
+      "glossary_accuracy": 0.715,
+      "glossary_hits": 1261,
+      "tm_term_hit": 0.231,
+      "tm_term_n": 13
+    },
+    {
+      "pid": "S0147687424700789",
+      "sentences": 148,
+      "glossary_entries": 3391,
+      "vocab": 293,
+      "term_coverage": 0.703,
+      "glossary_accuracy": 0.736,
+      "glossary_hits": 1362,
+      "tm_term_hit": 0.254,
+      "tm_term_n": 63
+    },
+    {
+      "pid": "S0147687425700152",
+      "sentences": 151,
+      "glossary_entries": 3359,
+      "vocab": 281,
+      "term_coverage": 0.527,
+      "glossary_accuracy": 0.769,
+      "glossary_hits": 783,
+      "tm_term_hit": 0.526,
+      "tm_term_n": 19
+    },
+    {
+      "pid": "S0147687425700267",
+      "sentences": 166,
+      "glossary_entries": 3392,
+      "vocab": 340,
+      "term_coverage": 0.618,
+      "glossary_accuracy": 0.569,
+      "glossary_hits": 1188,
+      "tm_term_hit": 0.207,
+      "tm_term_n": 29
+    },
+    {
+      "pid": "S0147687425700322",
+      "sentences": 81,
+      "glossary_entries": 3401,
+      "vocab": 240,
+      "term_coverage": 0.571,
+      "glossary_accuracy": 0.484,
+      "glossary_hits": 717,
+      "tm_term_hit": 0.286,
+      "tm_term_n": 7
+    },
+    {
+      "pid": "S0147687425700334",
+      "sentences": 168,
+      "glossary_entries": 3350,
+      "vocab": 334,
+      "term_coverage": 0.575,
+      "glossary_accuracy": 0.706,
+      "glossary_hits": 1148,
+      "tm_term_hit": 0.231,
+      "tm_term_n": 13
+    },
+    {
+      "pid": "S0147687425700401",
+      "sentences": 107,
+      "glossary_entries": 3417,
+      "vocab": 238,
+      "term_coverage": 0.571,
+      "glossary_accuracy": 0.66,
+      "glossary_hits": 801,
+      "tm_term_hit": 0.167,
+      "tm_term_n": 18
+    },
+    {
+      "pid": "S0147687425700413",
+      "sentences": 142,
+      "glossary_entries": 3387,
+      "vocab": 310,
+      "term_coverage": 0.645,
+      "glossary_accuracy": 0.711,
+      "glossary_hits": 1095,
+      "tm_term_hit": 0.222,
+      "tm_term_n": 27
+    },
+    {
+      "pid": "S0147687425700802",
+      "sentences": 158,
+      "glossary_entries": 3441,
+      "vocab": 329,
+      "term_coverage": 0.629,
+      "glossary_accuracy": 0.544,
+      "glossary_hits": 1022,
+      "tm_term_hit": 0.258,
+      "tm_term_n": 31
+    },
+    {
+      "pid": "S0147687426700018",
+      "sentences": 172,
+      "glossary_entries": 3394,
+      "vocab": 323,
+      "term_coverage": 0.573,
+      "glossary_accuracy": 0.728,
+      "glossary_hits": 1205,
+      "tm_term_hit": 0.444,
+      "tm_term_n": 9
+    },
+    {
+      "pid": "S0147687426700043",
+      "sentences": 87,
+      "glossary_entries": 3436,
+      "vocab": 267,
+      "term_coverage": 0.663,
+      "glossary_accuracy": 0.629,
+      "glossary_hits": 795,
+      "tm_term_hit": 0.316,
+      "tm_term_n": 19
+    },
+    {
+      "pid": "S014768742670016X",
+      "sentences": 292,
+      "glossary_entries": 3170,
+      "vocab": 621,
+      "term_coverage": 0.435,
+      "glossary_accuracy": 0.653,
+      "glossary_hits": 1731,
+      "tm_term_hit": 0.393,
+      "tm_term_n": 28
+    }
+  ],
+  "mean": {
+    "term_coverage": 0.593,
+    "glossary_accuracy": 0.68,
+    "tm_term_hit": 0.261
+  }
+}

@@ -1,0 +1,37 @@
+QA report: /home/chekinmr/deepseek-harness/vestnik/eng_comp/S0147687425700802_Толстыгин_1_2026.md
+  errors=7  warnings=2  info=4
+
+## ERROR (7)
+  - [term_missing] Термин «факультета почвоведения» не найден в переводе (в корпусе: «faculty of soil science»).
+      fix: faculty of soil science
+  - [term_missing] Термин «московской области» не найден в переводе (в корпусе: «moscow oblast»).
+      fix: moscow oblast
+  - [term_missing] Термин «новой методов» не найден в переводе (в корпусе: «new method»).
+      fix: new method
+  - [term_missing] Термин «то время» не найден в переводе (в корпусе: «while»).
+      fix: while
+  - [term_missing] Термин «связи между» не найден в переводе (в корпусе: «relationship between»).
+      fix: relationship between
+  - [term_missing] Термин «гранулометрического состава» не найден в переводе (в корпусе: «granulometric composition»).
+      fix: granulometric composition
+  - [term_missing] Термин «веществ в почв» не найден в переводе (в корпусе: «substances in soil»).
+      fix: substances in soil
+
+## WARNING (2)
+  - [hyphen_range] L287: Диапазон через дефис: в корпусе только короткое тире (15-20 → 15–20).
+      fix: 15–20
+      … 4-5
+  - [ref_double_slash] В списке литературы 36 записей с разделителем «//» (русская традиция; в английском тексте не нужен).
+      fix: Journal Name, 2020, Vol. 1, pp. 1–10.
+
+## INFO (4)
+  - [sentence_length] Предложений длиннее 70 слов: 1 (p90 корпуса — 51).
+      … This approach would allow more specific conclusions to be drawn regarding nanoscale structure format
+  - [space_before_punct] L59: Пробел перед знаком препинания (артефакт конвертации или калька).
+      … _ ,
+  - [space_before_punct] L125: Пробел перед знаком препинания (артефакт конвертации или калька).
+      … L ,
+  - [double_space] L200: Двойной пробел.
+      … y  R
+
+style score: 22/100

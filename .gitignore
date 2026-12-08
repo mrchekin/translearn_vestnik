@@ -1,0 +1,23 @@
+# PDF-оригиналы — вне репозитория (пересобираются/хранятся отдельно)
+*.pdf
+
+# Крупные производные артефакты: обрезки рисунков (~85 МБ)
+# пересобираются командой `python3 src/figures.py`
+translearn/data/figures/
+
+# Корпус: в git идут только Markdown-версии статей
+work/*
+!work/rus_comp/
+!work/eng_comp/
+work/*/**:Zone.Identifier
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Служебные артефакты Windows/OneDrive
+*:Zone.Identifier
+
+# Локальное
+.DS_Store

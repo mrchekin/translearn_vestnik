@@ -1,0 +1,220 @@
+{
+  "articles": [
+    {
+      "pid": "S0147687423030122",
+      "pairs": 367,
+      "one_to_one": 280,
+      "ru_only": 14,
+      "en_only": 73,
+      "num_pairs": 152,
+      "num_agree": 135,
+      "num_agree_rate": 0.888
+    },
+    {
+      "pid": "S0147687423040063",
+      "pairs": 223,
+      "one_to_one": 207,
+      "ru_only": 15,
+      "en_only": 1,
+      "num_pairs": 41,
+      "num_agree": 33,
+      "num_agree_rate": 0.805
+    },
+    {
+      "pid": "S0147687423040075",
+      "pairs": 216,
+      "one_to_one": 194,
+      "ru_only": 17,
+      "en_only": 5,
+      "num_pairs": 104,
+      "num_agree": 96,
+      "num_agree_rate": 0.923
+    },
+    {
+      "pid": "S0147687423040099",
+      "pairs": 159,
+      "one_to_one": 151,
+      "ru_only": 8,
+      "en_only": 0,
+      "num_pairs": 49,
+      "num_agree": 47,
+      "num_agree_rate": 0.959
+    },
+    {
+      "pid": "S0147687424010058",
+      "pairs": 223,
+      "one_to_one": 209,
+      "ru_only": 13,
+      "en_only": 1,
+      "num_pairs": 107,
+      "num_agree": 96,
+      "num_agree_rate": 0.897
+    },
+    {
+      "pid": "S0147687424700054-Дабахов 2",
+      "pairs": 194,
+      "one_to_one": 193,
+      "ru_only": 1,
+      "en_only": 0,
+      "num_pairs": 49,
+      "num_agree": 46,
+      "num_agree_rate": 0.939
+    },
+    {
+      "pid": "S014768742470011X",
+      "pairs": 194,
+      "one_to_one": 174,
+      "ru_only": 14,
+      "en_only": 6,
+      "num_pairs": 105,
+      "num_agree": 86,
+      "num_agree_rate": 0.819
+    },
+    {
+      "pid": "S0147687424700364",
+      "pairs": 127,
+      "one_to_one": 124,
+      "ru_only": 3,
+      "en_only": 0,
+      "num_pairs": 29,
+      "num_agree": 25,
+      "num_agree_rate": 0.862
+    },
+    {
+      "pid": "S0147687424700388",
+      "pairs": 215,
+      "one_to_one": 201,
+      "ru_only": 8,
+      "en_only": 6,
+      "num_pairs": 126,
+      "num_agree": 109,
+      "num_agree_rate": 0.865
+    },
+    {
+      "pid": "S0147687424700509",
+      "pairs": 231,
+      "one_to_one": 206,
+      "ru_only": 17,
+      "en_only": 8,
+      "num_pairs": 88,
+      "num_agree": 81,
+      "num_agree_rate": 0.92
+    },
+    {
+      "pid": "S0147687424700789",
+      "pairs": 159,
+      "one_to_one": 148,
+      "ru_only": 9,
+      "en_only": 2,
+      "num_pairs": 55,
+      "num_agree": 51,
+      "num_agree_rate": 0.927
+    },
+    {
+      "pid": "S0147687425700152",
+      "pairs": 156,
+      "one_to_one": 151,
+      "ru_only": 3,
+      "en_only": 2,
+      "num_pairs": 113,
+      "num_agree": 103,
+      "num_agree_rate": 0.912
+    },
+    {
+      "pid": "S0147687425700267",
+      "pairs": 171,
+      "one_to_one": 166,
+      "ru_only": 3,
+      "en_only": 2,
+      "num_pairs": 58,
+      "num_agree": 50,
+      "num_agree_rate": 0.862
+    },
+    {
+      "pid": "S0147687425700322",
+      "pairs": 88,
+      "one_to_one": 81,
+      "ru_only": 6,
+      "en_only": 1,
+      "num_pairs": 54,
+      "num_agree": 41,
+      "num_agree_rate": 0.759
+    },
+    {
+      "pid": "S0147687425700334",
+      "pairs": 174,
+      "one_to_one": 168,
+      "ru_only": 5,
+      "en_only": 1,
+      "num_pairs": 88,
+      "num_agree": 60,
+      "num_agree_rate": 0.682
+    },
+    {
+      "pid": "S0147687425700401",
+      "pairs": 124,
+      "one_to_one": 107,
+      "ru_only": 12,
+      "en_only": 5,
+      "num_pairs": 28,
+      "num_agree": 26,
+      "num_agree_rate": 0.929
+    },
+    {
+      "pid": "S0147687425700413",
+      "pairs": 156,
+      "one_to_one": 142,
+      "ru_only": 6,
+      "en_only": 8,
+      "num_pairs": 84,
+      "num_agree": 74,
+      "num_agree_rate": 0.881
+    },
+    {
+      "pid": "S0147687425700802",
+      "pairs": 183,
+      "one_to_one": 158,
+      "ru_only": 20,
+      "en_only": 5,
+      "num_pairs": 49,
+      "num_agree": 47,
+      "num_agree_rate": 0.959
+    },
+    {
+      "pid": "S0147687426700018",
+      "pairs": 179,
+      "one_to_one": 172,
+      "ru_only": 7,
+      "en_only": 0,
+      "num_pairs": 68,
+      "num_agree": 64,
+      "num_agree_rate": 0.941
+    },
+    {
+      "pid": "S0147687426700043",
+      "pairs": 95,
+      "one_to_one": 87,
+      "ru_only": 7,
+      "en_only": 1,
+      "num_pairs": 26,
+      "num_agree": 19,
+      "num_agree_rate": 0.731
+    },
+    {
+      "pid": "S014768742670016X",
+      "pairs": 301,
+      "one_to_one": 292,
+      "ru_only": 4,
+      "en_only": 5,
+      "num_pairs": 125,
+      "num_agree": 119,
+      "num_agree_rate": 0.952
+    }
+  ],
+  "total": {
+    "articles": 21,
+    "pairs": 3935,
+    "one_to_one": 3611,
+    "num_agree_rate": 0.881
+  }
+}
